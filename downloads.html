@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>التنزيلات | MASTER NQ</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Cairo',sans-serif;
+}
+
+body{
+background:#030303;
+color:white;
+overflow-x:hidden;
+min-height:100vh;
+}
+
+/* ===== Background ===== */
+
+.bg{
+position:fixed;
+inset:0;
+z-index:-1;
+background:
+radial-gradient(circle at top right,#00ff8830,transparent 30%),
+radial-gradient(circle at bottom left,#00ff8820,transparent 30%);
+}
+
+/* ===== Navbar ===== */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 7%;
+background:#00000080;
+backdrop-filter:blur(15px);
+border-bottom:1px solid #ffffff10;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.logo img{
+width:60px;
+height:60px;
+border-radius:50%;
+border:2px solid #00ff88;
+box-shadow:0 0 20px #00ff88;
+}
+
+.logo h1{
+color:#00ff88;
+font-size:28px;
+font-weight:900;
+}
+
+.back-btn{
+text-decoration:none;
+color:#00ff88;
+font-weight:700;
+border:1px solid #00ff88;
+padding:12px 22px;
+border-radius:15px;
+transition:0.3s;
+}
+
+.back-btn:hover{
+background:#00ff88;
+color:black;
+}
+
+/* ===== Page ===== */
+
+.downloads-page{
+padding:120px 7%;
+}
+
+.page-title{
+font-size:75px;
+margin-bottom:20px;
+font-weight:900;
+}
+
+.page-title span{
+color:#00ff88;
+text-shadow:0 0 25px #00ff88;
+}
+
+.page-desc{
+font-size:20px;
+color:#bdbdbd;
+margin-bottom:60px;
+line-height:2;
+}
+
+/* ===== Card ===== */
+
+.download-card{
+max-width:700px;
+background:#0d0d0d;
+border:1px solid #ffffff10;
+padding:40px;
+border-radius:35px;
+position:relative;
+overflow:hidden;
+transition:0.4s;
+}
+
+.download-card::before{
+content:"";
+position:absolute;
+inset:0;
+background:linear-gradient(130deg,#00ff8820,transparent);
+opacity:0;
+transition:0.4s;
+}
+
+.download-card:hover::before{
+opacity:1;
+}
+
+.download-card:hover{
+transform:translateY(-10px);
+border-color:#00ff88;
+box-shadow:0 0 40px #00ff8820;
+}
+
+.pdf-top{
+display:flex;
+align-items:center;
+gap:25px;
+margin-bottom:40px;
+}
+
+.pdf-icon{
+width:90px;
+height:90px;
+border-radius:25px;
+background:#00ff8810;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:45px;
+box-shadow:0 0 25px #00ff8820;
+}
+
+.pdf-top h2{
+font-size:35px;
+margin-bottom:10px;
+}
+
+.pdf-top p{
+color:#bdbdbd;
+line-height:2;
+}
+
+/* ===== Info ===== */
+
+.pdf-info{
+display:flex;
+gap:20px;
+margin-bottom:40px;
+flex-wrap:wrap;
+}
+
+.info-box{
+flex:1;
+min-width:120px;
+background:#050505;
+border:1px solid #ffffff10;
+padding:20px;
+border-radius:20px;
+text-align:center;
+}
+
+.info-box span{
+display:block;
+color:#8f8f8f;
+margin-bottom:10px;
+font-size:15px;
+}
+
+.info-box h3{
+color:#00ff88;
+font-size:22px;
+}
+
+/* ===== Button ===== */
+
+.download-btn{
+display:block;
+width:100%;
+text-align:center;
+padding:20px;
+border-radius:20px;
+background:#00ff88;
+color:black;
+text-decoration:none;
+font-size:20px;
+font-weight:900;
+transition:0.3s;
+box-shadow:0 0 25px #00ff8840;
+}
+
+.download-btn:hover{
+transform:scale(1.03);
+}
+
+/* ===== Responsive ===== */
+
+@media(max-width:900px){
+
+.page-title{
+font-size:45px;
+}
+
+.pdf-top{
+flex-direction:column;
+align-items:flex-start;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<!-- ===== Navbar ===== -->
+
+<nav>
+
+<div class="logo">
+
+<img src="channels4_profile.jpg">
+
+<h1>MASTER NQ</h1>
+
+</div>
+
+<a href="index.html" class="back-btn">
+الرجوع للرئيسية
+</a>
+
+</nav>
+
+<!-- ===== Downloads ===== -->
+
+<section class="downloads-page">
+
+<h1 class="page-title">
+
+قسم <span>التنزيلات</span>
+
+</h1>
+
+<p class="page-desc">
+
+كل الملفات المهمة الخاصة بالكورس متوفرة هنا للتحميل المباشر.
+
+</p>
+
+<div class="download-card">
+
+<div class="pdf-top">
+
+<div class="pdf-icon">
+📕
+</div>
+
+<div>
+
+<h2>Macro Time PDF</h2>
+
+<p>
+
+شرح كامل وعميق للـ Macro Time في التداول بطريقة احترافية.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="pdf-info">
+
+<div class="info-box">
+
+<span>النوع</span>
+
+<h3>PDF</h3>
+
+</div>
+
+<div class="info-box">
+
+<span>الحجم</span>
+
+<h3>2.4 MB</h3>
+
+</div>
+
+<div class="info-box">
+
+<span>المستوى</span>
+
+<h3>Advanced</h3>
+
+</div>
+
+</div>
+
+<a href="macro-time.pdf" download class="download-btn">
+
+تحميل الملف
+
+</a>
+
+</div>
+
+</section>
+
+</body>
+
+</html>
